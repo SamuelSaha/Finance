@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Reflex / build
+backend/
+*.zip
+*.db
+*.duckdb
+*.sqlite
+
+# macOS
+.DS_Store
