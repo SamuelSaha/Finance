@@ -1,0 +1,80 @@
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: Windows Subsystem for Linux (WSL) is recommended for improving initial
+install times.
+Warning: Unable to bind to :8000 due to: [WinError 10048] Une seule utilisation
+de chaque adresse de socket (protocole/adresse rÚseau/port) est habituellement 
+autorisÚe.
+Info: The backend will run on port 8001.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+----------------------------- Starting Reflex App -----------------------------
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Traceback (most recent call last):
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\utils\prerequisites.py", line 349, in compile_or_validate_app
+    get_compiled_app(
+    ~~~~~~~~~~~~~~~~^
+        check_if_schema_up_to_date=check_if_schema_up_to_date,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        prerender_routes=prerender_routes,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\utils\prerequisites.py", line 268, in get_compiled_app
+    app._compile(prerender_routes=prerender_routes, dry_run=dry_run, use_rich=use_rich)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\app.py", line 1248, in _compile
+    self._compile_page(route, save_page=should_compile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\app.py", line 878, in _compile_page
+    component = compiler.compile_unevaluated_page(
+        route, self._unevaluated_pages[route], self.style, self.theme
+    )
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\compiler\compiler.py", line 806, in compile_unevaluated_page
+    component = into_component(page.component)
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\compiler\compiler.py", line 736, in into_component
+    component_called = component()
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\app\app.py", line 31, in index
+    rx.hstack(
+    ~~~~~~~~~^
+        my_balance_card(),
+        ^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        justify=["center", "center", "flex-end"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\components\radix\themes\layout\stack.py", line 43, in create
+    return super().create(
+           ~~~~~~~~~~~~~~^
+        *children,
+        ^^^^^^^^^^
+        **props,
+        ^^^^^^^^
+    )
+    ^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\components\radix\themes\base.py", line 135, in create
+    component = super().create(*children, **props)
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\components\component.py", line 1065, in create
+    return cls._create(children_normalized, **props)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\components\component.py", line 1080, in _create
+    comp._post_init(children=list(children), **props)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\reflex\components\component.py", line 802, in _post_init
+    raise TypeError(
+    ...<2 lines>...
+    )
+TypeError: Invalid var passed for prop HStack.justify, expected type typing.Union[typing.Literal['start', 'center', 'end', 'between'], reflex.components.core.breakpoints.Breakpoints[str, typing.Literal['start', 'center', 'end', 'between']]], got value ['center', 'center', 'flex-end'] of type collections.abc.Sequence[str].
+Happened while evaluating page 'index'

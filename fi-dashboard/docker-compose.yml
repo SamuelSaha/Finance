@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - LOCAL_DB_PATH=/app/data/fi.duckdb
+    command: reflex run --env prod

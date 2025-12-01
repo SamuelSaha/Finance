@@ -1,0 +1,262 @@
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: Windows Subsystem for Linux (WSL) is recommended for improving initial
+install times.
+Warning: Unable to bind to :8000 due to: [WinError 10048] Une seule utilisation
+de chaque adresse de socket (protocole/adresse rÚseau/port) est habituellement 
+autorisÚe.
+Info: The backend will run on port 8001.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+----------------------------- Starting Reflex App -----------------------------
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_source in UploadState without defining it. It will be completely removed in
+0.9.0. (app\ui\pages\upload_page.py:15)
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_account_id in UploadState without defining it. It will be completely 
+removed in 0.9.0. (app\ui\pages\upload_page.py:22)
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+[12:38:50] Compiling: -------------------------------------- 100% 60/60 0:00:02
+Warning: There was an error running command: 
+['C:\\Users\\samue\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Oven-sh.Bun_Mi
+crosoft.Winget.Source_8wekyb3d8bbwe\\bun-windows-x64\\bun.EXE', 'install', 
+'--legacy-peer-deps']. Falling back to: ['C:\\Program Files\\nodejs\\npm.CMD', 
+'install', '--legacy-peer-deps'].
+--------------------------------- App Running ---------------------------------
+App running at: http://localhost:3001/
+Backend running at: http://0.0.0.0:8001
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_source in UploadState without defining it. It will be completely removed in
+0.9.0. (app\ui\pages\upload_page.py:15)
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_account_id in UploadState without defining it. It will be completely 
+removed in 0.9.0. (app\ui\pages\upload_page.py:22)
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+[13:07:59] Compiling: -------------------------------------- 100% 60/60 0:00:06
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Process granian-worker:
+Traceback (most recent call last):
+  File "C:\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "C:\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\granian\server\mp.py", line 73, in wrapped
+    callback = callback_loader()
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\granian\_internal.py", line 65, in load_target
+    module = load_module(path)
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\.venv\Lib\site-packages\granian\_internal.py", line 47, in load_module
+    __import__(module_name)
+    ~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\app\app.py", line 2, in <module>
+    from app.ui.layout import layout
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\app\ui\layout.py", line 9, in <module>
+    from app.ui.topbar import topbar
+  File "C:\Users\samue\Desktop\my_finance_app\fi-dashboard\app\ui\topbar.py", line 1
+    height="32px",
+IndentationError: unexpected indent
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: `reflex.plugins.sitemap.SitemapPlugin` plugin is enabled by default, 
+but not explicitly added to the config. If you want to use it, please add it to
+the `plugins` list in your config inside of `rxconfig.py`. To disable this 
+plugin, set `disable_plugins` to `['reflex.plugins.sitemap.SitemapPlugin']`.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: more_horizontal. Please use one of the following: 
+move_horizontal, rectangle_horizontal, align_center_horizontal, 
+align_end_horizontal, align_horizontal_distribute_center, 
+align_horizontal_distribute_end, align_horizontal_distribute_start, 
+align_horizontal_justify_center, align_horizontal_justify_end, 
+align_horizontal_justify_start, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_source in UploadState without defining it. It will be completely removed in
+0.9.0. (app\ui\pages\upload_page.py:15)
+DeprecationWarning: state_auto_setters defaulting to True has been deprecated 
+in version 0.8.9. The default value will be changed to False in a future 
+release. Set state_auto_setters explicitly or define setters explicitly. Used 
+set_account_id in UploadState without defining it. It will be completely 
+removed in 0.9.0. (app\ui\pages\upload_page.py:22)
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+Warning: Invalid icon tag: check_circle. Please use one of the following: 
+check_check, loader_circle, message_circle_code, message_circle_dashed, 
+message_circle_heart, message_circle_more, message_circle_off, 
+message_circle_plus, message_circle_question, message_circle_reply, ...
+See full list at https://reflex.dev/docs/library/data-display/icon/#icons-list.
+Using 'circle_help' icon instead.
+[13:09:08] Compiling: -------------------------------------- 100% 60/60 0:00:04
+Warning: There was an error running command: 
+['C:\\Users\\samue\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Oven-sh.Bun_Mi
+crosoft.Winget.Source_8wekyb3d8bbwe\\bun-windows-x64\\bun.EXE', 'install', 
+'--legacy-peer-deps']. Falling back to: ['C:\\Program Files\\nodejs\\npm.CMD', 
+'install', '--legacy-peer-deps'].
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            [Reflex Frontend Exception]
+ Error:  No module update found for route routes/._index
+Error:  No module update found for route routes/._index
+    at http://localhost:3002/@id/__x00__virtual:react-router/hmr-runtime:441:25
+
+[Reflex Frontend Exception]
+ Error:  No module update found for route routes/._index
+Error:  No module update found for route routes/._index
+    at http://localhost:3002/@id/__x00__virtual:react-router/hmr-runtime:441:25
+
+[Reflex Frontend Exception]
+ Error:  No module update found for route routes/._index
+Error:  No module update found for route routes/._index
+    at http://localhost:3002/@id/__x00__virtual:react-router/hmr-runtime:441:25
+
+     [Reflex Frontend Exception]
+ Error:  No module update found for route routes/._index
+Error:  No module update found for route routes/._index
+    at http://localhost:3002/@id/__x00__virtual:react-router/hmr-runtime:441:25
+
