@@ -12,5 +12,9 @@ backend/
 *.duckdb
 *.sqlite
 
+# Allow app-specific backend utilities inside fi-dashboard
+!fi-dashboard/backend/
+!fi-dashboard/backend/**
+
 # macOS
 .DS_Store
